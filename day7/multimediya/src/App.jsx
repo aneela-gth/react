@@ -1,21 +1,21 @@
-import Multimediya from "./components/multimeidya"
-import Fstivels from "./components/festiveles"
-import Hestory from "./components/hestory"
-import Navbar from "./components/navebar"
-import Footer from "./components/footer"
+import Footer from "./components/footer.jsx";
+import Hestory from "./components/hestory.jsx";
+import Multimediya from "./components/multimeidya.jsx";
+import Navbar from "./components/navebar.jsx";
+import Festiveles from "./components/festiveles.jsx";
+
+
 
 function App() {
-  
   return (
     <div>
-     <Navbar></Navbar>
-     <Multimediya></Multimediya>
-     <Fstivels></Fstivels>
-     <Hestory></Hestory>
-     <Footer></Footer>
-    
+    <Navbar></Navbar>
+    <Multimediya></Multimediya>
+    <Hestory></Hestory>
+    <Festiveles></Festiveles>
+    <Footer></Footer>
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
