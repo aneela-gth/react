@@ -6,6 +6,8 @@ import Projects from "./Components/Projects";
 import About from "./Components/About";
 import Skills from "./Components/Skils";
 import Contact from "./Components/Contact";
+import Resume from "./Components/Resume";
+import Certificates from "./Components/Certificates";
 
 
 
@@ -14,10 +16,14 @@ function App() {
     <>
       <Navbar />
       <Home></Home>
+      <About></About>
       <Skills></Skills>
       <Projects></Projects>
-       <About></About>
+      <Resume></Resume>
+      <Certificates></Certificates>
       <Contact></Contact>
+       
+      
   
      
     </>

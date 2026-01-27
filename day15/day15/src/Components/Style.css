@@ -11,7 +11,7 @@ body {
   padding: 20px 60px;
   display: flex;
   justify-content: space-between;
-  background: #85a01b;
+  background: #565b15;
   
 }
 
@@ -22,7 +22,7 @@ body {
 }
 
 .nav-links a {
-  color: rgb(249, 234, 234);
+  color: rgb(226, 205, 226);
   text-decoration: none;
 }
 
@@ -40,6 +40,49 @@ body {
 .section {
   min-height: 100vh;
   padding: 120px;
+}
+
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 70px);
+    background: #020617;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+
+    /* hidden by default */
+    transform: translateX(-100%);
+    transition: transform 0.4s ease;
+  }
+
+  /* when menu is open */
+  .nav-links.open {
+    transform: translateX(0);
+  }
+
+  .nav-links li a {
+    font-size: 20px;
+  }
+}
+
+/* EXTRA SMALL DEVICES */
+@media (max-width: 480px) {
+  .logo {
+    font-size: 20px;
+  }
+
+  .menu-icon {
+    font-size: 24px;
+  }
 }
 /* ------------------------ */
 /* RESET */
@@ -174,6 +217,7 @@ body {
     margin-top: 40px;
   }
 }
+
 /* ------------------ */
 /* PROJECT SECTION */
 .projects {
@@ -563,4 +607,79 @@ body {
   .resume-actions {
     flex-direction: column;
   }
+}
+/* -------------------------------- */
+/* resume */
+.resume-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.resume-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.resume-frame {
+  width: 100%;
+  max-width: 900px;
+  height: 600px;
+  border: none;
+}
+
+.resume-buttons {
+  margin-top: 20px;
+}
+
+.resume-btn {
+  margin: 10px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+/* ------------------------- */
+/* certificates */
+.certificates-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.certificates-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.certificate-card {
+  background: #0f172a;
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+}
+
+.certificate-img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.verify-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 16px;
+  background: #06b6d4;
+  color: #000;
+  text-decoration: none;
+  border-radius: 20px;
+  font-weight: bold;
 }

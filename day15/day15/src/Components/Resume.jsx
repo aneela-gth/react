@@ -1,34 +1,33 @@
 import React from "react";
-import resume from "../assets/resume.pdf";
-import "./style.css";
+import "./Style.css";
 
 const Resume = () => {
   return (
     <section id="resume" className="resume-section">
-      <h2 className="resume-title">Resume</h2>
+      <h2 className="resume-title">My Resume</h2>
 
       <div className="resume-container">
         <iframe
-          src={resume}
-          title="Resume"
+          src="https://drive.google.com/file/d/17KWr1PhUCczFVJwzHqVirOudeptSa-AP/preview"
+          title="Bandi Aneela Resume"
           className="resume-frame"
+          allow="autoplay"
         ></iframe>
       </div>
 
       <div className="resume-buttons">
         <a
-          href={resume}
+          href="https://drive.google.com/file/d/17KWr1PhUCczFVJwzHqVirOudeptSa-AP/view?usp=sharing"
           target="_blank"
           rel="noopener noreferrer"
-          className="resume-btn view"
+          className="resume-btn"
         >
-          👁 View Fullscreen
+          👁 View on Google Drive
         </a>
 
         <a
-          href={resume}
-          download
-          className="resume-btn download"
+          href="https://drive.google.com/uc?export=download&id=17KWr1PhUCczFVJwzHqVirOudeptSa-AP"
+          className="resume-btn"
         >
           📄 Download Resume
         </a>
@@ -38,3 +37,6 @@ const Resume = () => {
 };
 
 export default Resume;
+
+
+

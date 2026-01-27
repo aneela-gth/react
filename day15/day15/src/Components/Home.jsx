@@ -1,5 +1,6 @@
 import React from "react";
 import "./style.css";
+import profileImg from "../assets/WhatsApp Image 2025-10-27 at 12.30.47_2f04ba51.jpg";
 
 const Home = () => {
   return (
@@ -9,7 +10,7 @@ const Home = () => {
 
         <h1>
           Aneela <br />
-          <span>Python Full Stack Developer</span>
+          <span className="moving-text">Python Full Stack Developer</span>
         </h1>
 
         <p>
@@ -37,7 +38,7 @@ const Home = () => {
 
       <div className="home-right">
         <div className="image-ring">
-          <img src="/src/assets/WhatsApp Image 2025-10-27 at 12.30.47_2f04ba51.jpg" alt="profile" />
+          <img src={profileImg} alt="profile" />
         </div>
       </div>
     </section>
