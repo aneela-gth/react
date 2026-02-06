@@ -33,7 +33,7 @@ export default function Contact() {
           <span>💼 GitHub</span>
           <p>
             <a
-              href="https://github.com/aneela-gth"
+              href="https://github.com/aneela-gth/react/tree/main/day15/day15"
               target="_blank"
               rel="noreferrer"
             >

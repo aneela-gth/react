@@ -1,5 +1,6 @@
 import React from "react";
 import "./style.css";
+import "./Hero.css";
 import profileImg from "../assets/WhatsApp Image 2025-10-27 at 12.30.47_2f04ba51.jpg";
 
 const Home = () => {

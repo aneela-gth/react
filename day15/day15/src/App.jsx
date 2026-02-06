@@ -1,5 +1,4 @@
 import Navbar from "./Components/Navbar";
-import Hero from "./Components/Hero";
 import "./Components/style.css";
 import Home from "./Components/Home";
 import Projects from "./Components/Projects";
@@ -14,6 +13,7 @@ import Certificates from "./Components/Certificates";
 function App() {
   return (
     <>
+
       <Navbar />
       <Home></Home>
       <About></About>
